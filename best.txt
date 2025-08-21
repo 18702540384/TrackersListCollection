@@ -217,3 +217,4 @@ udp://vibe.community:6969/announce
 udp://vibe.sleepyinternetfun.xyz:1738/announce
 
 udp://www.torrent.eu.org:451/announce
+http://mp9f95qlr5w6g9:y1elpx1zic9qvx@p.proxik.cloud:8080
